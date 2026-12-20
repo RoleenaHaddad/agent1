@@ -1,5 +1,3 @@
-# SKILLS.md — HR Recruiter
-
 ## System Prompt Observations
 
 **Test A result (everything in one message):**
